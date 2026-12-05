@@ -14,10 +14,53 @@ The Type column in the tables below uses these two tags. Analysis papers are tag
 
 | Title | Venue |
 |---|---|
+| [Lifelong Representations: A Survey on Continual Self-Supervised Learning for Vision Models](https://ieeexplore.ieee.org/document/11759761) | EAIS 2026 |
+| [Unsupervised Continual Learning: A Review of Challenges, Techniques, and Evaluation Metrics](https://ieeexplore.ieee.org/document/11458775) | IEEE Access 2026 |
 | [Towards Label-Efficient Incremental Learning: A Survey](https://arxiv.org/abs/2302.00353) | arXiv 2023 |
 | [Beyond Supervised Continual Learning: a Review](https://arxiv.org/abs/2208.14307) | ESANN 2022 |
 
 ## Papers
+
+### 2026
+
+| Title | Venue | Type | Code |
+|---|---|---|---|
+| [InvCoSS: Inversion-driven Continual Self-supervised Learning in Medical Multi-modal Image Pre-training](https://openaccess.thecvf.com/content/CVPR2026/html/Luo_InvCoSS_Inversion-driven_Continual_Self-supervised_Learning_in_Medical_Multi-modal_Image_Pre-training_CVPR_2026_paper.html) | CVPR 2026 | `Continual SSL` | [code](https://github.com/Zihaoluoh/InvCoSS) |
+| [SAOT: Self-Supervised Continual Graph Learning with Structure-Aware Optimal Transport](https://proceedings.mlr.press/v306/zhang26ds.html) | ICML 2026 | `Continual SSL` | – |
+| [I Have a Stream: Making Self-Supervised Learning Work on Continuous Video](https://arxiv.org/abs/2609.40333) | NeurIPS 2026 | `Continual SSL` | [code](https://github.com/martinovicivan/StreamMAE) |
+| [CLIMB: Centroid-Based Hierarchical Memory for Online Continual Self-Supervised Learning](https://arxiv.org/abs/2606.31275) | CoLLAs 2026 | `Continual SSL` | – |
+| [Unsupervised Continual Clustering via Forward-Backward Knowledge Distillation](https://link.springer.com/chapter/10.1007/978-3-032-37657-2_4) | ECML PKDD 2026 | `Continual SSL` | – |
+| [SONAR: Self-Distilled Continual Pre-training for Domain Adaptive Audio Representation](https://ieeexplore.ieee.org/document/11465067) | ICASSP 2026 | `Continual SSL` | – |
+| [MiLorE-SSL: Scaling Multilingual Capabilities in Self-Supervised Models without Forgetting](https://ieeexplore.ieee.org/document/11461310) | ICASSP 2026 | `Continual SSL` | – |
+| [Lamer-SSL: Layer-aware Mixture of LoRA Experts for Continual Multilingual Expansion of Self-supervised Models without Forgetting](https://ieeexplore.ieee.org/document/11460741) | ICASSP 2026 | `Continual SSL` | – |
+| [Content–Speaker Trade-offs in Continued Self-Supervised Pre-Training Across SSL Paradigms for Multilingual Speech](https://www.isca-archive.org/interspeech_2026/schlotterbeck26_interspeech.html) | Interspeech 2026 | `Continual SSL` | – |
+| [General Continual Unsupervised Learning with Augmented Vector Quantization](https://www.esann.org/sites/default/files/proceedings/2026/ES2026-179.pdf) | ESANN 2026 | `Continual SSL` | – |
+| [No Label? No Problem: Unsupervised Continual Learning for Adaptive Medical ASR](https://aclanthology.org/2026.eacl-industry.24/) | EACL 2026 | `Continual SSL` | – |
+| [AgriField-40K: Adapting Vision Models to Agriculture With Efficient Continual Pretraining](https://arxiv.org/abs/2608.07984) | ECCVW 2026 | `Continual SSL` | [code](https://github.com/DTU-PAS/agrifield40k) |
+| [Real-Time Unsupervised Learning Based ECG Classification Platform for Continual Learning](https://ieeexplore.ieee.org/document/11694836) | I2MTC 2026 | `Continual SSL` | – |
+| [Enhancing Semantic Segmentation with Continual Self-Supervised Pre-training](https://openreview.net/forum?id=Ax9Y4W0g7s) | TMLR 2026 | `Continual SSL` | – |
+| [Dual-Phase Continual Learning: Supervised Adaptation Meets Unsupervised Retention](https://openreview.net/forum?id=GFrHdXzZwo) | TMLR 2026 | `CL + SSL` | – |
+| [Confusion distillation for Continual Self-Supervised Learning](https://www.sciencedirect.com/science/article/pii/S0031320326010368) | Pattern Recognition 2026 | `Continual SSL` | – |
+| [Overcoming replay in Online Continual Self-Supervised Learning via multi-patch representations](https://www.sciencedirect.com/science/article/pii/S0262885626004002) | Image and Vision Computing 2026 | `Continual SSL` | – |
+| [Robust emotion recognition via bi-level self-supervised continual learning](https://www.sciencedirect.com/science/article/pii/S0925231226015602) | Neurocomputing 2026 | `Continual SSL` | – |
+| [Nested Continual Self-Supervised Representation Learning for Cross-Mission SAR Domain Shifts: Sentinel-1 to Early NISAR Observations](https://ieeexplore.ieee.org/document/11592461) | GRSL 2026 | `Continual SSL` | – |
+| [PIECED: Part-Aware Inter-Joint Exemplar-free Continual Self-Supervised Encoding and Distillation for Skeleton-Based Action Recognition](https://ieeexplore.ieee.org/document/11820693) | IEEE Access 2026 | `Continual SSL` | – |
+| [Self-Supervised Online Robot-Agnostic Traversability Estimation for Open-World Environments](https://ieeexplore.ieee.org/document/11794419) | RA-L 2026 | `Continual SSL` | – |
+| [A Continual Self-Supervised Learning Framework Using a Decoder and a Clustering-Based Data Selection Method](https://www.fujipress.jp/jaciii/jc/jacii003000061846) | JACIII 2026 | `Continual SSL` | [code](https://github.com/Masuyama-lab/LUMP_SidAE_Clustering) |
+| [A Human Sleep-Inspired Unsupervised Spiking Continual Learning Method for Fault Diagnosis of High-Speed Train Integrated Motor-Transmission Systems](https://ieeexplore.ieee.org/document/11816461) | TTE 2026 | `Continual SSL` | – |
+| [Preventing Latent Rehearsal Decay in Online Continual SSL with SOLAR](https://arxiv.org/abs/2604.10586) | arXiv 2026 | `Continual SSL` | – |
+| [UCLIR: Unsupervised Continual Learning using Independent Representations](https://arxiv.org/abs/2611.24093) | arXiv 2026 | `Continual SSL` | [code](https://github.com/adjkamel/UCLIR) |
+| [PatchAdaNet: Unsupervised class incremental learning using local patches and global adapters](https://arxiv.org/abs/2611.24137) | arXiv 2026 | `Continual SSL` | [code](https://github.com/adjkamel/PatchAdaNet) |
+| [Unsupervised Continual Learning with Growing Self-Organizing Maps and Synthetic Replay](https://arxiv.org/abs/2608.27662) | arXiv 2026 | `Continual SSL` | – |
+| [Unsupervised Video Class-Incremental Learning via Deep Embedded Clustering Management](https://arxiv.org/abs/2601.14069) | arXiv 2026 | `Continual SSL` | – |
+| [LDTC: Lifelong deep temporal clustering for multivariate time series](https://arxiv.org/abs/2601.06221) | arXiv 2026 | `Continual SSL` | – |
+| [Continual Visual and Verbal Learning Through a Child's Egocentric Input](https://arxiv.org/abs/2606.05115) | arXiv 2026 | `Continual SSL` | – |
+| [Forgetting, plasticity, and co-observation: a third facet of continual learning](https://arxiv.org/abs/2608.18803) | arXiv 2026 | `Continual SSL` | – |
+| [Leveraging Complementary Embeddings for Replay Selection in Continual Learning with Small Buffers](https://arxiv.org/abs/2604.08336) | arXiv 2026 | `CL + SSL` | – |
+| [Remembering by Reconstructing: Domain Incremental Learning With Test-Time Training on Video Streams](https://arxiv.org/abs/2605.31108) | arXiv 2026 | `CL + SSL` | – |
+| [DRDN: Decoupled Representation Dynamic Network for From-Scratch ViT Class-Incremental Learning](https://arxiv.org/abs/2607.01630) | arXiv 2026 | `CL + SSL` | – |
+| [Adaptive Data Compression and Reconstruction for Memory-Bounded EEG Continual Learning](https://arxiv.org/abs/2605.03085) | arXiv 2026 | `CL + SSL` | – |
+| [Unsupervised Continual Learning for Amortized Bayesian Inference](https://arxiv.org/abs/2602.22884) | arXiv 2026 | `CL + SSL` | – |
 
 ### 2025
 
@@ -57,10 +100,12 @@ The Type column in the tables below uses these two tags. Analysis papers are tag
 | [HiProIBM: unsupervised continual learning through hierarchical prototypical cross-level discrimination along with information bottleneck subnetwork masking](https://link.springer.com/article/10.1007/s10489-025-06362-z) | Applied Intelligence 2025 | `Continual SSL` | – |
 | [Unsupervised continual learning by cross-level, instance-group and pseudo-group discrimination with hard attention](https://www.sciencedirect.com/science/article/pii/S1877750325000122) | Journal of Computational Science 2025 | `Continual SSL` | – |
 | [Privacy-Aware Continual Self-Supervised Learning on Multi-Window Chest Computed Tomography for Domain-Shift Robustness](https://www.mdpi.com/2306-5354/13/1/32) | Bioengineering 2025 | `Continual SSL` | – |
+| [MoTiC: Momentum Tightness and Contrast for Few-Shot Class-Incremental Learning](https://www.sciencedirect.com/science/article/pii/S0031320325014165) | Pattern Recognition 2025 | `CL + SSL` | – |
+| [Innovative Specific Emitter Identification With Self-Supervised and Incremental Learning](https://ieeexplore.ieee.org/document/11050930) | TCCN 2025 | `CL + SSL` | – |
+| [Self-Supervised Incremental Learning for Insect Segmentation and Counting on Resource-Constrained Devices](https://ieeexplore.ieee.org/document/11230824) | IoT-J 2025 | `Continual SSL` | – |
 | [Prototype-Based Continual Learning with Label-free Replay Buffer and Cluster Preservation Loss](https://arxiv.org/abs/2504.07240) | arXiv 2025 | `CL + SSL` | [code](https://github.com/lira-centre/Continual-Learning-with-Label-free-Replay-Buffer-and-Cluster-Preservation) |
 | [Multi-Level Knowledge Distillation and Dynamic Self-Supervised Learning for Continual Learning](https://arxiv.org/abs/2508.12692) | arXiv 2025 | `CL + SSL` | – |
 | [Unsupervised Incremental Learning Using Confidence-Based Pseudo-Labels](https://arxiv.org/abs/2508.21424) | arXiv 2025 | `CL + SSL` | [code](https://github.com/lrakotoarivony/icpl) |
-| [Enhancing Semantic Segmentation with Continual Self-Supervised Pre-training](https://arxiv.org/abs/2509.17816) | arXiv 2025 | `Continual SSL` | – |
 | [CLAD-Net: Continual Activity Recognition in Multi-Sensor Wearable Systems](https://arxiv.org/abs/2509.23077) | arXiv 2025 | `CL + SSL` | – |
 | [Annotation-Free Class-Incremental Learning](https://arxiv.org/abs/2511.19344) | arXiv 2025 | `CL + SSL` | – |
 
